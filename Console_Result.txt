@@ -1,0 +1,524 @@
+[RemoteTestNG] detected TestNG version 7.7.0
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Request method:	POST
+Request URI:	https://webapps.tekstac.com/OAuthRestApi/webapi/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	username=user1
+				password=pass123
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 38
+Date: Thu, 14 Aug 2025 08:48:24 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+{
+    "auth_code": "JqeTZTp-pfqqttKsh1yUhw"
+}
+Authentication Code: JqeTZTp-pfqqttKsh1yUhw
+Request method:	POST
+Request URI:	https://webapps.tekstac.com/OAuthRestApi/webapi/auth/token
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	auth_code=JqeTZTp-pfqqttKsh1yUhw
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 62
+Date: Thu, 14 Aug 2025 08:48:24 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+{
+    "access_token": "w2fiwveOhrdradT33YW7Dweq1KkgUCNFY-VfErf59XA"
+}
+Access Token: w2fiwveOhrdradT33YW7Dweq1KkgUCNFY-VfErf59XA
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+
+===== Running Test: Add User Positive (Data-Driven) =====
+Running Test: Add User Positive (Data-Driven)
+Request method:	POST
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/addUser
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	userId=10004
+				emailId=user4@test.com
+				aadhaarNumber=123400000019
+				firstName=Raj
+				lastName=Kapoor
+				phoneNumber=7867656545
+				gender=Male
+Path params:	<none>
+Headers:		Accept=application/json
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 627
+Date: Thu, 14 Aug 2025 08:48:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    },
+    {
+        "userId": 10004,
+        "emailId": "user4@test.com",
+        "aadhaarNumber": "123400000019",
+        "firstName": "Raj",
+        "lastName": "Kapoor",
+        "phoneNumber": "7867656545",
+        "gender": "Male"
+    }
+]
+
+===== Running Test: Add User Negative (Missing Fields) =====
+Running Test: Add User Negative (Missing Fields)
+Request method:	POST
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/addUser
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	firstName=
+Path params:	<none>
+Headers:		Accept=application/json
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 584
+Date: Thu, 14 Aug 2025 08:48:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    },
+    {
+        "userId": 0,
+        "emailId": null,
+        "aadhaarNumber": null,
+        "firstName": "",
+        "lastName": null,
+        "phoneNumber": null,
+        "gender": null
+    }
+]
+
+===== Running Test: Update user - positive =====
+Request method:	PUT
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/updateUserNumber
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+userId=10002&phoneNumber=9998887776
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 471
+Date: Thu, 14 Aug 2025 08:48:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "9998887776",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===== Running Test: Update user - negative =====
+Request method:	PUT
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/updateUserNumber
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+userId=99999&firstName=NoOne
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 471
+Date: Thu, 14 Aug 2025 08:48:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===== Running Test: Delete user by id - negative =====
+Request method:	DELETE
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/deleteUserById/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 471
+Date: Thu, 14 Aug 2025 08:48:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===== Running Test: Delete user by id - positive =====
+Request method:	DELETE
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/deleteUserById/10001
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 316
+Date: Thu, 14 Aug 2025 08:48:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===== Running Test: View users List =====
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/viewUserList
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 471
+Date: Thu, 14 Aug 2025 08:48:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10001,
+        "emailId": "user1@test.com",
+        "aadhaarNumber": "123400000011",
+        "firstName": "Raj",
+        "lastName": "Kumar",
+        "phoneNumber": "1234567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10002,
+        "emailId": "user2@test.com",
+        "aadhaarNumber": "123400000031",
+        "firstName": "Rahul",
+        "lastName": "Dravid",
+        "phoneNumber": "2334567890",
+        "gender": "Male"
+    },
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===== Running Test: View user by id - negative =====
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/viewUserById/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 204 
+Date: Thu, 14 Aug 2025 08:48:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+===== Running Test: View user by id - positive =====
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/viewUserById/10002
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 157
+Date: Thu, 14 Aug 2025 08:48:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+{
+    "userId": 10002,
+    "emailId": "user2@test.com",
+    "aadhaarNumber": "123400000031",
+    "firstName": "Rahul",
+    "lastName": "Dravid",
+    "phoneNumber": "2334567890",
+    "gender": "Male"
+}
+
+===== Running Test: View users by gender - negative =====
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/viewUserByGender/UnknownGender
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 2
+Date: Thu, 14 Aug 2025 08:48:28 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    
+]
+
+===== Running Test: View users by gender - positive =====
+Request method:	GET
+Request URI:	https://webapps.tekstac.com/HotelAPI/UserService/viewUserByGender/Female
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 158
+Date: Thu, 14 Aug 2025 08:48:28 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+[
+    {
+        "userId": 10003,
+        "emailId": "user3@test.com",
+        "aadhaarNumber": "123400000041",
+        "firstName": "Preethi",
+        "lastName": "S",
+        "phoneNumber": "3234567890",
+        "gender": "Female"
+    }
+]
+
+===============================================
+HotelAPI Suite
+Total tests run: 12, Passes: 7, Failures: 5, Skips: 0
+===============================================
+

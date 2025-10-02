@@ -1,0 +1,1 @@
+[{"userId":10002,"emailId":"user2@test.com","aadhaarNumber":"123400000031","firstName":"Rahul","lastName":"Dravid","phoneNumber":"2334567890","gender":"Male"},{"userId":10003,"emailId":"user3@test.com","aadhaarNumber":"123400000041","firstName":"Preethi","lastName":"S","phoneNumber":"3234567890","gender":"Female"}]

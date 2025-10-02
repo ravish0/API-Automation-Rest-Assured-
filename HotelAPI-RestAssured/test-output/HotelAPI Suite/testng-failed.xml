@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [HotelAPI Suite]">
+  <listeners>
+    <listener class-name="com.Hotel.API.utils.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="API Tests(failed)">
+    <classes>
+      <class name="com.Hotel.API.tests.Delete_user_by_id">
+        <methods>
+          <include name="deleteUserNegative"/>
+        </methods>
+      </class> <!-- com.Hotel.API.tests.Delete_user_by_id -->
+      <class name="com.Hotel.API.tests.Add_user">
+        <methods>
+          <include name="addUserNegative"/>
+        </methods>
+      </class> <!-- com.Hotel.API.tests.Add_user -->
+      <class name="com.Hotel.API.tests.View_user_by_gender">
+        <methods>
+          <include name="viewByGenderNegative"/>
+        </methods>
+      </class> <!-- com.Hotel.API.tests.View_user_by_gender -->
+      <class name="com.Hotel.API.tests.View_user_by_id">
+        <methods>
+          <include name="viewByIdNegative"/>
+        </methods>
+      </class> <!-- com.Hotel.API.tests.View_user_by_id -->
+      <class name="com.Hotel.API.tests.Update_user">
+        <methods>
+          <include name="updateUserNegative"/>
+        </methods>
+      </class> <!-- com.Hotel.API.tests.Update_user -->
+    </classes>
+  </test> <!-- API Tests(failed) -->
+</suite> <!-- Failed suite [HotelAPI Suite] -->

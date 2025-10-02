@@ -1,0 +1,13 @@
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\base\Base.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\config\Configuration.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\Add_user.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\Delete_user_by_id.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\Update_user.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\View_user_by_gender.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\View_user_by_id.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\tests\View_user_list.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\utils\ExcelDataProvider.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\utils\ExcelReader.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\utils\ExtentManager.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\utils\ResponseUtil.java
+C:\Users\MICRO\Downloads\RestAssured_HotelAPI_Framework_fullCRUD\src\test\java\com\Hotel\API\utils\TestListener.java

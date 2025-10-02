@@ -1,0 +1,16 @@
+<suite name="HotelAPI Suite">
+<listeners>
+<listener class-name="com.Hotel.API.utils.TestListener"/>
+</listeners>
+<test name="API Tests">
+<classes>
+<class name="com.Hotel.API.tests.Auth_code_And_Access_Token"/>
+<class name="com.Hotel.API.tests.Add_user"/>
+<class name="com.Hotel.API.tests.Update_user"/>
+<class name="com.Hotel.API.tests.Delete_user_by_id"/>
+<class name="com.Hotel.API.tests.View_user_list"/>
+<class name="com.Hotel.API.tests.View_user_by_id"/>
+<class name="com.Hotel.API.tests.View_user_by_gender"/>
+</classes>
+</test>
+</suite>
